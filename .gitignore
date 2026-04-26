@@ -2,20 +2,36 @@
 venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Django
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
 
 # Node
 node_modules/
+frontend/node_modules/
+
+# React build
+build/
+dist/
+frontend/build/
 
 # Environment
 .env
+
+# VS Code
+.vscode/
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Docker
+# Logs
 *.log
 
-# Build
-build/
-dist/
+# Docker
+docker-compose.override.yml
